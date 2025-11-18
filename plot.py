@@ -3,14 +3,14 @@ import matplotlib.pyplot as plt
 
 def create_cricket_plot():
     # Cricket score data
-    players = ["Rohit", "Gill", "SKY"]
-    runs = [45, 72, 35]
+    players = ["Rohit", "Gill", "SKY","Samson"]
+    runs = [45, 72, 35,111]
 
     # Create the plot
     plt.figure(figsize=(7, 4))
     plt.bar(players, runs)
-    plt.title("Cricket Score Chart")
-    plt.xlabel("Players")
+    plt.title("Players Score Chart")
+    plt.xlabel("Players score")
     plt.ylabel("Runs")
     plt.grid(axis='y', linestyle='--', alpha=0.5)
 
