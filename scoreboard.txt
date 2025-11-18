@@ -1,2 +1,3 @@
 "Rohit Sharma - 45 runs" 
 "Shubman Gill - 72 runs" 
+"Suryakumar Yadav - 35 runs (Powerplay)" 
